@@ -1,0 +1,12 @@
+{
+	"actorSpecification": 1,
+	"name": "big-bad-rq2",
+	"title": "Project Playwright Crawler Typescript",
+	"description": "Crawlee and Playwright project in typescript.",
+	"version": "0.0",
+	"meta": {
+		"templateId": "ts-crawlee-playwright-chrome",
+		"model": "<FILL-IN-MODEL>"
+	},
+	"dockerfile": "../Dockerfile"
+}
